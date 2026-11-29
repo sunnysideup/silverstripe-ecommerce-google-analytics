@@ -5,14 +5,6 @@ namespace Sunnysideup\EcommerceGoogleAnalytics;
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\Forms\FieldList;
 
-/**
-  * ### @@@@ START REPLACEMENT @@@@ ###
-  * WHY: automated upgrade
-  * OLD: SilverStripe\ORM\DataExtension
-  * NEW: SilverStripe\Core\Extension ...  (COMPLEX)
-  * EXP: Removed deprecated class SilverStripe\ORM\DataExtension - subclass SilverStripe\Core\Extension instead. See: https://docs.silverstripe.org/en/6/changelogs/6.0.0/
-  * ### @@@@ STOP REPLACEMENT @@@@ ###
-  */
 use SilverStripe\Core\Extension;
 
 /**
@@ -21,7 +13,7 @@ use SilverStripe\Core\Extension;
  * @property \Sunnysideup\Ecommerce\Pages\CheckoutPage|\Sunnysideup\EcommerceGoogleAnalytics\CheckoutPageDataExtension $owner
  * @property bool $EnableGoogleAnalytics
  */
-class CheckoutPageDataExtension extends DataExtension
+class CheckoutPageDataExtension extends Extension
 {
     /**
      * standard SS variable.
