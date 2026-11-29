@@ -4,7 +4,8 @@ namespace Sunnysideup\EcommerceGoogleAnalytics;
 
 use SilverStripe\Control\Director;
 use SilverStripe\Core\Config\Config;
-use SilverStripe\ORM\DataExtension;
+
+use SilverStripe\Core\Extension;
 use Sunnysideup\Ecommerce\Pages\CheckoutPage;
 use TheIconic\Tracking\GoogleAnalytics\Analytics;
 
@@ -13,7 +14,7 @@ use TheIconic\Tracking\GoogleAnalytics\Analytics;
  *
  * @property \Sunnysideup\Ecommerce\Model\Order|\Sunnysideup\EcommerceGoogleAnalytics\AnalyticsTransactionReversal $owner
  */
-class AnalyticsTransactionReversal extends DataExtension
+class AnalyticsTransactionReversal extends Extension
 {
     private static $test_mode = false;
 

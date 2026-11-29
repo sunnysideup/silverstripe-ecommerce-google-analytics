@@ -4,7 +4,8 @@ namespace Sunnysideup\EcommerceGoogleAnalytics;
 
 use SilverStripe\Forms\CheckboxField;
 use SilverStripe\Forms\FieldList;
-use SilverStripe\ORM\DataExtension;
+
+use SilverStripe\Core\Extension;
 
 /**
  * Class \Sunnysideup\EcommerceGoogleAnalytics\CheckoutPageDataExtension
@@ -12,7 +13,7 @@ use SilverStripe\ORM\DataExtension;
  * @property \Sunnysideup\Ecommerce\Pages\CheckoutPage|\Sunnysideup\EcommerceGoogleAnalytics\CheckoutPageDataExtension $owner
  * @property bool $EnableGoogleAnalytics
  */
-class CheckoutPageDataExtension extends DataExtension
+class CheckoutPageDataExtension extends Extension
 {
     /**
      * standard SS variable.
