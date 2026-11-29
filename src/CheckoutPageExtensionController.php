@@ -54,11 +54,11 @@ class CheckoutPageExtensionController extends Extension
                                 \'ecommerce:addItem\',
                                 {
                                     \'id\': \'' . $owner->currentOrder->ID . '\',
-                                    \'name\': \'' . $orderItemName . '\',
-                                    \'sku\': \'' . $sku . '\',
-                                    \'category\': \'' . $category . '\',
-                                    \'price\': \'' . $orderItem->CalculatedTotal . '\',
-                                    \'quantity\': \'' . $orderItem->Quantity . '\',
+                                    \'name\': ' . json_encode((string) $orderItemName) . ',
+                                    \'sku\': ' . json_encode((string) $sku) . ',
+                                    \'category\': ' . json_encode((string) $category) . ',
+                                    \'price\': ' . json_encode((string) $orderItem->CalculatedTotal) . ',
+                                    \'quantity\': ' . json_encode((string) $orderItem->Quantity) . ',
                                 }
                             );';
                     }
@@ -75,7 +75,7 @@ class CheckoutPageExtensionController extends Extension
                             {
                                 \'id\': \'' . $owner->currentOrder->ID . '\',
                                 \'revenue\': \'' . $owner->currentOrder->getSubTotal() . '\',
-                                \'currency\': \'' . $currencyUsedString . '\'
+                                \'currency\': ' . json_encode((string) $currencyUsedString) . '
                             }
                         );
                         ' . $items . '
