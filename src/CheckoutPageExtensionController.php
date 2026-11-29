@@ -2,6 +2,7 @@
 
 namespace Sunnysideup\EcommerceGoogleAnalytics;
 
+use Sunnysideup\Ecommerce\Pages\CheckoutPageController;
 use SilverStripe\Control\Director;
 use SilverStripe\Core\Config\Config;
 use SilverStripe\Core\Extension;
@@ -13,7 +14,7 @@ use Sunnysideup\Ecommerce\Pages\Product;
 /**
  * Class \Sunnysideup\EcommerceGoogleAnalytics\CheckoutPageExtensionController
  *
- * @property \Sunnysideup\Ecommerce\Pages\CheckoutPageController|\Sunnysideup\EcommerceGoogleAnalytics\CheckoutPageExtensionController $owner
+ * @property CheckoutPageController|CheckoutPageExtensionController $owner
  */
 class CheckoutPageExtensionController extends Extension
 {
@@ -23,7 +24,7 @@ class CheckoutPageExtensionController extends Extension
      */
     public function onAfterInit()
     {
-        $owner = $this->owner;
+        $owner = $this->getOwner();
         if ($owner->EnableGoogleAnalytics && $owner->currentOrder && (Director::isLive() || isset($_GET['testanalytics']))) {
             $var = EcommerceConfig::get(CheckoutPageDataExtension::class, 'google_analytics_variable');
             if ($var) {

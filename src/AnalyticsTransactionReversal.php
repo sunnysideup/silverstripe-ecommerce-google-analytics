@@ -2,6 +2,7 @@
 
 namespace Sunnysideup\EcommerceGoogleAnalytics;
 
+use Sunnysideup\Ecommerce\Model\Order;
 use SilverStripe\Control\Director;
 use SilverStripe\Core\Config\Config;
 
@@ -12,7 +13,7 @@ use TheIconic\Tracking\GoogleAnalytics\Analytics;
 /**
  * Class \Sunnysideup\EcommerceGoogleAnalytics\AnalyticsTransactionReversal
  *
- * @property \Sunnysideup\Ecommerce\Model\Order|\Sunnysideup\EcommerceGoogleAnalytics\AnalyticsTransactionReversal $owner
+ * @property Order|AnalyticsTransactionReversal $owner
  */
 class AnalyticsTransactionReversal extends Extension
 {
